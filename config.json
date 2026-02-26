@@ -1,0 +1,45 @@
+{
+  "monitoring": {
+    "check_interval": 5,
+    "baseline_duration": 1800,
+    "window_size": 20
+  },
+  "risk_scoring": {
+    "unknown_ip": 10,
+    "nonstandard_port": 15,
+    "baseline_deviation": 25,
+    "beacon_behavior": 30,
+    "new_outbound_process": 20,
+    "reputation_risk": 40
+  },
+  "thresholds": {
+    "suspicious": 30,
+    "high_risk": 60,
+    "critical": 100
+  },
+  "beacon_detection": {
+    "min_interval": 10,
+    "max_std_dev": 2.0,
+    "min_connections": 3
+  },
+  "database": {
+    "path": "sentinel.db",
+    "retention_days": 30
+  },
+  "logging": {
+    "log_dir": "logs",
+    "log_file": "sentinel.log",
+    "json_log": true
+  },
+  "common_ports": [
+    80, 443, 22, 21, 25, 53, 110, 143, 465, 587,
+    993, 995, 3306, 5432, 6379, 8080, 8443, 27017
+  ],
+  "common_ips": [
+    "1.1.1.1",
+    "8.8.8.8",
+    "8.8.4.4",
+    "208.67.222.222",
+    "208.67.220.220"
+  ]
+}
